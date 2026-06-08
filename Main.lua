@@ -1,4 +1,6 @@
- --// SNOW HUB 
+    return function()
+  
+    --// SNOW HUB 
 
     ----------------------------------------------------
     -- LOG SERVICE
